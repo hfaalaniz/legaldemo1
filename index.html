@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Estudio Jurídico de Abogados. Asesoramiento legal en Derecho Civil, Laboral, Penal y Comercial. Consultá hoy." />
+  <title>Estudio Jurídico de Abogados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="config.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">⚖</span>
+        <span><strong data-cfg="nombre">Estudio Jurídico</strong></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio"      data-i18n="nav.home">Inicio</a></li>
+        <li><a href="#sobre-mi"    data-i18n="nav.about">Perfil</a></li>
+
+        <!-- Áreas — dropdown -->
+        <li class="nav-dropdown">
+          <a href="#areas" class="nav-dropdown-toggle" data-i18n="nav.areas">Áreas <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown-menu">
+            <li><a href="/abogados-derecho-laboral-cordoba">👔 Derecho Laboral</a></li>
+            <li><a href="/abogados-derecho-civil-cordoba">⚖ Derecho Civil</a></li>
+            <li><a href="/abogados-derecho-penal-cordoba">🛡 Derecho Penal</a></li>
+            <li><a href="/abogados-derecho-comercial-cordoba">🏢 Derecho Comercial</a></li>
+            <li><a href="/abogados-derecho-familia-cordoba">👨‍👩‍👧 Derecho de Familia</a></li>
+            <li><a href="/abogados-derecho-inmobiliario-cordoba">🏠 Derecho Inmobiliario</a></li>
+          </ul>
+        </li>
+
+        <!-- Zonas — dropdown -->
+        <li class="nav-dropdown">
+          <a href="#cobertura" class="nav-dropdown-toggle">Zonas <span class="nav-caret">▾</span></a>
+          <ul class="nav-dropdown-menu">
+            <li><a href="/abogados-villa-carlos-paz">📍 Villa Carlos Paz</a></li>
+            <li><a href="/abogados-alta-gracia">📍 Alta Gracia</a></li>
+            <li><a href="/abogados-la-calera">📍 La Calera</a></li>
+            <li><a href="/abogados-villa-allende">📍 Villa Allende</a></li>
+            <li><a href="/abogados-jesus-maria">📍 Jesús María</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#proceso"     data-i18n="nav.process">Proceso</a></li>
+        <li><a href="#testimonios" data-i18n="nav.testimonials">Testimonios</a></li>
+        <li><a href="#precios"     data-i18n="nav.fees">Honorarios</a></li>
+      </ul>
+
+      <!-- Language switcher -->
+      <div class="lang-switcher" id="langSwitcher">
+        <button class="lang-btn active" data-lang="es" aria-label="Español">
+          <img src="https://flagcdn.com/w40/ar.png" width="22" height="15" alt="AR" />
+          <span>ES</span>
+        </button>
+        <button class="lang-btn" data-lang="en" aria-label="English">
+          <img src="https://flagcdn.com/w40/us.png" width="22" height="15" alt="US" />
+          <span>EN</span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <!-- CDN: Palacio de Justicia / tribunales -->
+    <div class="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge" data-i18n="hero.badge">Estudio Jurídico Profesional · Córdoba</div>
+      <h1 data-i18n="hero.h1">Defensa legal con <em>experiencia</em><br>y compromiso absoluto</h1>
+      <p class="hero-sub" data-i18n="hero.sub">Más de 15 años protegiendo los derechos e intereses de personas y empresas. Consultas confidenciales disponibles las 24 hs, todos los días del año.</p>
+      <div class="hero-ctas">
+        <a href="#contacto" class="btn btn-primary" data-i18n="hero.cta1">Solicitar consulta gratuita</a>
+        <a href="#areas" class="btn btn-outline" data-i18n="hero.cta2">Ver áreas de práctica</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong data-cfg="stat_casos"><span>+</span>120</strong>
+          <small data-i18n="hero.stat1">Casos resueltos<br>con éxito</small>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <strong data-cfg="stat_años">15<span>+</span></strong>
+          <small data-i18n="hero.stat2">Años de ejercicio<br>profesional</small>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <strong data-cfg="stat_horas">24<span>hs</span></strong>
+          <small data-i18n="hero.stat3">Disponibilidad<br>urgencias</small>
+        </div>
+        <div class="stat-div"></div>
+        <div class="stat">
+          <strong data-cfg="stat_sat">98<span>%</span></strong>
+          <small data-i18n="hero.stat4">Clientes<br>satisfechos</small>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span class="scroll-label">Scroll</span>
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <div class="trust-bar">
+    <div class="container trust-inner">
+      <div class="trust-item"><span class="trust-icon">🔒</span> <span data-i18n="trust.1">Confidencialidad garantizada</span></div>
+      <div class="trust-item"><span class="trust-icon">📋</span> <span data-i18n="trust.2">Matrícula profesional activa</span></div>
+      <div class="trust-item"><span class="trust-icon">🏛</span> <span data-i18n="trust.3">Colegio de Abogados de Córdoba</span></div>
+      <div class="trust-item"><span class="trust-icon">⏱</span> <span data-i18n="trust.4">Respuesta en menos de 24 hs</span></div>
+      <div class="trust-item"><span class="trust-icon">📞</span> <span data-i18n="trust.5">Atención 24 hs — 365 días</span></div>
+    </div>
+  </div>
+
+  <!-- ===== SOBRE MÍ ===== -->
+  <section class="about" id="sobre-mi">
+    <div class="container about-grid">
+
+      <div class="about-img-wrap">
+        <div class="about-img-frame">
+          <!-- CDN: foto de estudio jurídico / bufete -->
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80&auto=format&fit=crop"
+            alt="Estudio Jurídico de Abogados"
+            loading="lazy"
+          />
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-icon">🏅</span>
+          <div>
+            <strong>+15</strong>
+            <span>años de trayectoria</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <div class="section-label" data-i18n="about.label">Perfil Profesional</div>
+        <h2 data-i18n="about.h2">Equipo comprometido con sus <span class="accent">resultados</span></h2>
+        <p class="about-lead" data-i18n="about.lead">Nuestro equipo está integrado por abogados egresados de las principales universidades del país, con posgrados en diversas ramas del derecho y más de 15 años de trayectoria profesional.</p>
+        <p data-i18n="about.body">Su enfoque combina el rigor técnico con una atención personalizada, asegurando que cada cliente comprenda su situación y las estrategias disponibles para resolver su caso de la manera más eficiente.</p>
+        <ul class="about-highlights">
+          <li><span class="check">✓</span> <span data-i18n="about.li1">Egresados de la Universidad nacional de Córdoba (UNC)</span></li>
+          <li><span class="check">✓</span> <span data-i18n="about.li2">Posgrado en Derecho Empresarial — UCA</span></li>
+          <li><span class="check">✓</span> <span data-i18n="about.li3">Miembros activos del Colegio Público de Abogados</span></li>
+          <li><span class="check">✓</span> <span data-i18n="about.li4">Especialización en mediación y resolución de conflictos</span></li>
+        </ul>
+        <a href="#contacto" class="btn btn-primary" data-i18n="about.cta">Agendar una reunión</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ÁREAS DE PRÁCTICA ===== -->
+  <section class="areas" id="areas">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" data-i18n="areas.label">Servicios Legales</div>
+        <h2 data-i18n="areas.h2">Áreas de <span class="accent">práctica</span></h2>
+        <p class="section-desc" data-i18n="areas.desc">Cobertura integral en las ramas del derecho más relevantes para personas y empresas.</p>
+      </div>
+      <div class="areas-grid">
+
+        <!-- CIVIL -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="area-icon-wrap"><span>⚖</span></div>
+              <h3 data-i18n="areas.civil.title">Derecho Civil</h3>
+              <p data-i18n="areas.civil.desc">Contratos, sucesiones, daños y perjuicios, derechos reales y obligaciones entre particulares.</p>
+              <span class="flip-hint" data-i18n="areas.hint">Ver detalle →</span>
+            </div>
+            <div class="flip-back">
+              <div class="flip-back-icon">⚖</div>
+              <h3 data-i18n="areas.civil.title">Derecho Civil</h3>
+              <ul class="flip-list">
+                <li data-i18n="areas.civil.li1">Contratos y obligaciones civiles</li>
+                <li data-i18n="areas.civil.li2">Sucesiones, herencias y legados</li>
+                <li data-i18n="areas.civil.li3">Daños y perjuicios</li>
+                <li data-i18n="areas.civil.li4">Propiedad horizontal y consorcios</li>
+                <li data-i18n="areas.civil.li5">Derechos reales e hipotecas</li>
+                <li data-i18n="areas.civil.li6">Responsabilidad civil extracontractual</li>
+              </ul>
+              <a href="/abogados-derecho-civil-cordoba" class="flip-cta" data-i18n="areas.cta">Ver más →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- LABORAL -->
+        <div class="flip-card featured-flip">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="area-icon-wrap"><span>👔</span></div>
+              <h3 data-i18n="areas.laboral.title">Derecho Laboral</h3>
+              <p data-i18n="areas.laboral.desc">Defensa de trabajadores y empleadores ante despidos, accidentes de trabajo y conflictos laborales.</p>
+              <span class="flip-hint" data-i18n="areas.hint">Ver detalle →</span>
+            </div>
+            <div class="flip-back">
+              <div class="flip-back-icon">👔</div>
+              <h3 data-i18n="areas.laboral.title">Derecho Laboral</h3>
+              <ul class="flip-list">
+                <li data-i18n="areas.laboral.li1">Despidos y liquidaciones finales</li>
+                <li data-i18n="areas.laboral.li2">Accidentes laborales y ART</li>
+                <li data-i18n="areas.laboral.li3">Conciliaciones y acuerdos</li>
+                <li data-i18n="areas.laboral.li4">Hostigamiento y acoso laboral</li>
+                <li data-i18n="areas.laboral.li5">Reclamos por diferencias salariales</li>
+                <li data-i18n="areas.laboral.li6">Asesoramiento a empresas y RRHH</li>
+              </ul>
+              <a href="/abogados-derecho-laboral-cordoba" class="flip-cta" data-i18n="areas.cta">Ver más →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- PENAL -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="area-icon-wrap"><span>🛡</span></div>
+              <h3 data-i18n="areas.penal.title">Derecho Penal</h3>
+              <p data-i18n="areas.penal.desc">Defensa técnica en causas penales, asesoramiento a víctimas y representación ante el Ministerio Público.</p>
+              <span class="flip-hint" data-i18n="areas.hint">Ver detalle →</span>
+            </div>
+            <div class="flip-back">
+              <div class="flip-back-icon">🛡</div>
+              <h3 data-i18n="areas.penal.title">Derecho Penal</h3>
+              <ul class="flip-list">
+                <li data-i18n="areas.penal.li1">Defensa en causas penales complejas</li>
+                <li data-i18n="areas.penal.li2">Querella y denuncia penal</li>
+                <li data-i18n="areas.penal.li3">Excarcelaciones y exenciones</li>
+                <li data-i18n="areas.penal.li4">Recursos y apelaciones</li>
+                <li data-i18n="areas.penal.li5">Asistencia a víctimas de delitos</li>
+                <li data-i18n="areas.penal.li6">Representación ante fiscalías</li>
+              </ul>
+              <a href="/abogados-derecho-penal-cordoba" class="flip-cta" data-i18n="areas.cta">Ver más →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMERCIAL -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="area-icon-wrap"><span>🏢</span></div>
+              <h3 data-i18n="areas.comercial.title">Derecho Comercial</h3>
+              <p data-i18n="areas.comercial.desc">Constitución de sociedades, contratos empresariales, concursos y quiebras.</p>
+              <span class="flip-hint" data-i18n="areas.hint">Ver detalle →</span>
+            </div>
+            <div class="flip-back">
+              <div class="flip-back-icon">🏢</div>
+              <h3 data-i18n="areas.comercial.title">Derecho Comercial</h3>
+              <ul class="flip-list">
+                <li data-i18n="areas.comercial.li1">Constitución de SRL, SA y SAS</li>
+                <li data-i18n="areas.comercial.li2">Contratos comerciales y societarios</li>
+                <li data-i18n="areas.comercial.li3">Concursos preventivos y quiebras</li>
+                <li data-i18n="areas.comercial.li4">Litigios comerciales y arbitraje</li>
+                <li data-i18n="areas.comercial.li5">Fusiones y adquisiciones de empresas</li>
+                <li data-i18n="areas.comercial.li6">Due diligence y auditoría legal</li>
+              </ul>
+              <a href="#contacto" class="flip-cta" data-i18n="areas.cta">Consultar ahora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAMILIA -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="area-icon-wrap"><span>👨‍👩‍👧</span></div>
+              <h3 data-i18n="areas.familia.title">Derecho de Familia</h3>
+              <p data-i18n="areas.familia.desc">Divorcios, custodia, alimentos y toda problemática vinculada al ámbito familiar.</p>
+              <span class="flip-hint" data-i18n="areas.hint">Ver detalle →</span>
+            </div>
+            <div class="flip-back">
+              <div class="flip-back-icon">👨‍👩‍👧</div>
+              <h3 data-i18n="areas.familia.title">Derecho de Familia</h3>
+              <ul class="flip-list">
+                <li data-i18n="areas.familia.li1">Divorcio vincular contencioso y express</li>
+                <li data-i18n="areas.familia.li2">Régimen de visitas y tenencia</li>
+                <li data-i18n="areas.familia.li3">Cuota alimentaria y actualización</li>
+                <li data-i18n="areas.familia.li4">Adopción, tutela y curatela</li>
+                <li data-i18n="areas.familia.li5">Violencia familiar y medidas cautelares</li>
+                <li data-i18n="areas.familia.li6">Liquidación de bienes gananciales</li>
+              </ul>
+              <a href="#contacto" class="flip-cta" data-i18n="areas.cta">Consultar ahora</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- INMOBILIARIO -->
+        <div class="flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="area-icon-wrap"><span>🏠</span></div>
+              <h3 data-i18n="areas.inmobiliario.title">Derecho Inmobiliario</h3>
+              <p data-i18n="areas.inmobiliario.desc">Compraventas, alquileres, desalojos y regularización de propiedades urbanas y rurales.</p>
+              <span class="flip-hint" data-i18n="areas.hint">Ver detalle →</span>
+            </div>
+            <div class="flip-back">
+              <div class="flip-back-icon">🏠</div>
+              <h3 data-i18n="areas.inmobiliario.title">Derecho Inmobiliario</h3>
+              <ul class="flip-list">
+                <li data-i18n="areas.inmobiliario.li1">Compraventa y boletos de inmuebles</li>
+                <li data-i18n="areas.inmobiliario.li2">Desalojos y recupero de posesión</li>
+                <li data-i18n="areas.inmobiliario.li3">Contratos de locación y revisión</li>
+                <li data-i18n="areas.inmobiliario.li4">Usucapión y prescripción adquisitiva</li>
+                <li data-i18n="areas.inmobiliario.li5">Medianería y servidumbres</li>
+                <li data-i18n="areas.inmobiliario.li6">Regularización dominial</li>
+              </ul>
+              <a href="#contacto" class="flip-cta" data-i18n="areas.cta">Consultar ahora</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESO ===== -->
+  <section class="proceso" id="proceso">
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-label" data-i18n="proceso.label">Cómo trabajamos</div>
+        <h2 data-i18n="proceso.h2">Del problema a la <span class="accent">solución</span></h2>
+        <p class="section-desc" data-i18n="proceso.desc">Un proceso claro y transparente para que usted esté informado en cada paso.</p>
+      </div>
+      <div class="proceso-steps">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3 data-i18n="proceso.s1.title">Consulta inicial</h3>
+            <p data-i18n="proceso.s1.body">Nos cuenta su caso de forma confidencial. Analizamos la situación y explicamos las opciones sin compromiso.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3 data-i18n="proceso.s2.title">Diagnóstico legal</h3>
+            <p data-i18n="proceso.s2.body">Evaluamos documentos y antecedentes para diseñar la estrategia legal más conveniente para su caso.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3 data-i18n="proceso.s3.title">Estrategia y acuerdo</h3>
+            <p data-i18n="proceso.s3.body">Definimos en conjunto el plan de acción, honorarios y plazos estimados. Todo por escrito y con total claridad.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3 data-i18n="proceso.s4.title">Seguimiento continuo</h3>
+            <p data-i18n="proceso.s4.body">Gestionamos el caso y lo mantenemos informado en cada etapa hasta la resolución final.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIOS ===== -->
+  <section class="testimonios" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" data-i18n="test.label">Lo que dicen nuestros clientes</div>
+        <h2 data-i18n="test.h2">Historias de <span class="accent">éxito real</span></h2>
+      </div>
+      <div class="testimonios-grid">
+        <div class="testimonio-card">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="test.1.text">"El estudio resolvió mi caso laboral en tiempo récord. Siempre estuvieron disponibles para responder mis dudas. Gracias a su gestión recuperé todo lo que me correspondía."</p>
+          <div class="testimonio-author">
+            <div class="author-avatar">MG</div>
+            <div>
+              <strong data-i18n="test.1.name">Marcos García</strong>
+              <span data-i18n="test.1.case">Caso laboral · Despido sin causa</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card featured-t">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="test.2.text">"Pasé por un divorcio muy difícil y el estudio no solo me asesoró legalmente sino que me acompañó durante todo el proceso. Lograron un acuerdo justo para mis hijos y para mí."</p>
+          <div class="testimonio-author">
+            <div class="author-avatar">AL</div>
+            <div>
+              <strong data-i18n="test.2.name">Ana López</strong>
+              <span data-i18n="test.2.case">Caso de familia · Divorcio</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonio-card">
+          <div class="stars">★★★★★</div>
+          <p data-i18n="test.3.text">"Necesitaba constituir una SRL y desconocía el proceso. El equipo lo resolvió en pocos días, explicándome cada paso. Muy profesionales y accesibles."</p>
+          <div class="testimonio-author">
+            <div class="author-avatar">JR</div>
+            <div>
+              <strong data-i18n="test.3.name">Juan Rodríguez</strong>
+              <span data-i18n="test.3.case">Derecho comercial · SRL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRECIOS ===== -->
+  <section class="precios" id="precios">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label" data-i18n="fees.label">Honorarios</div>
+        <h2 data-i18n="fees.h2">Planes y <span class="accent">honorarios</span></h2>
+        <p class="section-desc" data-i18n="fees.desc">Transparencia total desde el primer momento. Sin costos ocultos ni sorpresas.</p>
+      </div>
+
+      <div class="precios-grid">
+
+        <!-- CONSULTA -->
+        <div class="precio-card">
+          <div class="precio-header">
+            <span class="precio-tier" data-cfg="plan1_nombre">Consulta</span>
+            <div class="precio-amount">
+              <span class="precio-currency">$</span>
+              <span class="precio-value" data-cfg="plan1_precio">0</span>
+            </div>
+            <p class="precio-desc" data-i18n="fees.p1.desc">Primera consulta diagnóstica sin cargo. Evaluamos su caso y le explicamos sus opciones.</p>
+          </div>
+          <ul class="precio-features">
+            <li class="yes" data-i18n="fees.p1.li1">Reunión presencial o virtual (30 min)</li>
+            <li class="yes" data-i18n="fees.p1.li2">Análisis inicial del caso</li>
+            <li class="yes" data-i18n="fees.p1.li3">Orientación legal básica</li>
+            <li class="yes" data-i18n="fees.p1.li4">Sin compromiso de contratación</li>
+            <li class="no"  data-i18n="fees.p1.li5">Representación judicial</li>
+            <li class="no"  data-i18n="fees.p1.li6">Redacción de documentos</li>
+          </ul>
+          <a href="#contacto" class="btn btn-dark btn-full" data-i18n="fees.p1.cta">Agendar consulta</a>
+          <p class="precio-note" data-cfg="plan1_nota">Sin costo — 100% gratuita</p>
+        </div>
+
+        <!-- ASESORAMIENTO -->
+        <div class="precio-card precio-featured">
+          <div class="precio-popular" data-i18n="fees.popular">Más elegido</div>
+          <div class="precio-header">
+            <span class="precio-tier" data-cfg="plan2_nombre">Asesoramiento</span>
+            <div class="precio-amount">
+              <span class="precio-currency">$</span>
+              <span class="precio-value" data-cfg="plan2_precio">45.000</span>
+            </div>
+            <p class="precio-desc" data-i18n="fees.p2.desc">Asesoramiento integral con seguimiento mensual. Ideal para personas y PyMEs.</p>
+          </div>
+          <ul class="precio-features">
+            <li class="yes" data-i18n="fees.p2.li1">Consultas ilimitadas por WhatsApp</li>
+            <li class="yes" data-i18n="fees.p2.li2">Revisión y redacción de contratos</li>
+            <li class="yes" data-i18n="fees.p2.li3">Cartas documento y notificaciones</li>
+            <li class="yes" data-i18n="fees.p2.li4">Asesoramiento preventivo mensual</li>
+            <li class="yes" data-i18n="fees.p2.li5">Respuesta en menos de 24 hs</li>
+            <li class="no"  data-i18n="fees.p2.li6">Representación en juicio</li>
+          </ul>
+          <a href="#contacto" class="btn btn-primary btn-full" data-i18n="fees.p2.cta">Contratar ahora</a>
+          <p class="precio-note" data-cfg="plan2_nota">Pago mensual · Cancelación sin penalidad</p>
+        </div>
+
+        <!-- REPRESENTACIÓN -->
+        <div class="precio-card">
+          <div class="precio-header">
+            <span class="precio-tier" data-i18n="fees.p3.tier">Representación</span>
+            <div class="precio-amount precio-custom">
+              <span class="precio-value" data-i18n="fees.p3.value">A consultar</span>
+            </div>
+            <p class="precio-desc" data-i18n="fees.p3.desc">Representación judicial completa en causas civiles, laborales, penales y comerciales.</p>
+          </div>
+          <ul class="precio-features">
+            <li class="yes" data-i18n="fees.p3.li1">Todo lo del plan Asesoramiento</li>
+            <li class="yes" data-i18n="fees.p3.li2">Representación judicial plena</li>
+            <li class="yes" data-i18n="fees.p3.li3">Presentaciones y escritos judiciales</li>
+            <li class="yes" data-i18n="fees.p3.li4">Audiencias y mediaciones</li>
+            <li class="yes" data-i18n="fees.p3.li5">Seguimiento hasta resolución final</li>
+            <li class="yes" data-i18n="fees.p3.li6">Honorarios según complejidad del caso</li>
+          </ul>
+          <a href="#contacto" class="btn btn-dark btn-full" data-i18n="fees.p3.cta">Solicitar presupuesto</a>
+          <p class="precio-note" data-i18n="fees.p3.note">Honorarios regulados por ley arancelaria</p>
+        </div>
+
+      </div>
+
+      <div class="precios-footer">
+        <span class="precios-footer-icon">ℹ</span>
+        <span data-i18n="fees.disclaimer">Los honorarios profesionales se rigen por la ley arancelaria vigente y pueden variar según la complejidad, urgencia y modalidad del caso. En la consulta inicial se entrega un presupuesto detallado por escrito.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ZONAS DE COBERTURA ===== -->
+  <section class="cobertura" id="cobertura">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">Cobertura geográfica</div>
+        <h2>Atendemos en <span class="accent">toda la región</span></h2>
+        <p class="section-desc">Córdoba capital y el Gran Córdoba. Consultas presenciales o por videollamada sin necesidad de trasladarse.</p>
+      </div>
+
+      <div class="cobertura-grid">
+
+        <!-- CÓRDOBA CAPITAL -->
+        <div class="cobertura-card cobertura-main">
+          <div class="cobertura-icon">🏛</div>
+          <h3>Córdoba Capital</h3>
+          <p>Oficina central en Duarte Quirós 1234, Piso 8. Atención de lunes a sábado.</p>
+          <ul class="cobertura-areas">
+            <li><a href="/abogados-derecho-laboral-cordoba">Derecho Laboral</a></li>
+            <li><a href="/abogados-derecho-civil-cordoba">Derecho Civil</a></li>
+            <li><a href="/abogados-derecho-penal-cordoba">Derecho Penal</a></li>
+            <li><a href="/abogados-derecho-comercial-cordoba">Derecho Comercial</a></li>
+            <li><a href="/abogados-derecho-familia-cordoba">Derecho de Familia</a></li>
+            <li><a href="/abogados-derecho-inmobiliario-cordoba">Derecho Inmobiliario</a></li>
+          </ul>
+          <a href="/consulta-gratuita" class="btn btn-primary btn-sm">Reservar turno</a>
+        </div>
+
+        <!-- VILLA CARLOS PAZ -->
+        <div class="cobertura-card">
+          <div class="cobertura-icon">🌄</div>
+          <h3>Villa Carlos Paz</h3>
+          <p>Valle de Punilla. Atención virtual o presencial en Córdoba capital.</p>
+          <a href="/abogados-villa-carlos-paz" class="cobertura-link">Ver servicios para Carlos Paz →</a>
+        </div>
+
+        <!-- ALTA GRACIA -->
+        <div class="cobertura-card">
+          <div class="cobertura-icon">⛪</div>
+          <h3>Alta Gracia</h3>
+          <p>Región Santa María. A 38 km de Córdoba capital. Videollamada disponible.</p>
+          <a href="/abogados-alta-gracia" class="cobertura-link">Ver servicios para Alta Gracia →</a>
+        </div>
+
+        <!-- LA CALERA -->
+        <div class="cobertura-card">
+          <div class="cobertura-icon">🏘</div>
+          <h3>La Calera</h3>
+          <p>Corredor noroeste. La Calera, Unquillo y Mendiolaza. Atención virtual.</p>
+          <a href="/abogados-la-calera" class="cobertura-link">Ver servicios para La Calera →</a>
+        </div>
+
+        <!-- VILLA ALLENDE -->
+        <div class="cobertura-card">
+          <div class="cobertura-icon">🌲</div>
+          <h3>Villa Allende</h3>
+          <p>Sierras Chicas. Villa Allende y Río Ceballos. Countries y barrios privados.</p>
+          <a href="/abogados-villa-allende" class="cobertura-link">Ver servicios para Villa Allende →</a>
+        </div>
+
+        <!-- JESÚS MARÍA -->
+        <div class="cobertura-card">
+          <div class="cobertura-icon">🌾</div>
+          <h3>Jesús María</h3>
+          <p>Norte cordobés. Jesús María, Colonia Caroya y Sinsacate. Derecho agrario.</p>
+          <a href="/abogados-jesus-maria" class="cobertura-link">Ver servicios para Jesús María →</a>
+        </div>
+
+      </div>
+
+      <!-- Servicios específicos destacados -->
+      <div class="section-header" style="margin-top:3.5rem;">
+        <div class="section-label">Consultas frecuentes</div>
+        <h2>Los casos que más <span class="accent">resolvemos</span></h2>
+      </div>
+      <div class="servicios-dest-grid">
+        <a href="/despido-sin-causa-abogado-cordoba" class="servicio-dest-card">
+          <span class="sd-icon">📋</span>
+          <div>
+            <strong>Despido sin causa</strong>
+            <span>Calculamos su indemnización en 24 hs</span>
+          </div>
+          <span class="sd-arrow">→</span>
+        </a>
+        <a href="/divorcio-express-cordoba" class="servicio-dest-card">
+          <span class="sd-icon">💍</span>
+          <div>
+            <strong>Divorcio express</strong>
+            <span>Sin alegar causales desde 2015</span>
+          </div>
+          <span class="sd-arrow">→</span>
+        </a>
+        <a href="/desalojo-inquilino-cordoba" class="servicio-dest-card">
+          <span class="sd-icon">🚪</span>
+          <div>
+            <strong>Desalojo de inquilinos</strong>
+            <span>Iniciamos el trámite en 48 hs</span>
+          </div>
+          <span class="sd-arrow">→</span>
+        </a>
+        <a href="/accidente-laboral-art-cordoba" class="servicio-dest-card">
+          <span class="sd-icon">🏥</span>
+          <div>
+            <strong>Accidente laboral / ART</strong>
+            <span>Reclamá más allá de la ART</span>
+          </div>
+          <span class="sd-arrow">→</span>
+        </a>
+        <a href="/constitucion-srl-sa-sas-cordoba" class="servicio-dest-card">
+          <span class="sd-icon">🏢</span>
+          <div>
+            <strong>Constitución de SRL / SAS</strong>
+            <span>SAS en 48–72 horas hábiles</span>
+          </div>
+          <span class="sd-arrow">→</span>
+        </a>
+        <a href="/consulta-gratuita" class="servicio-dest-card servicio-dest-cta">
+          <span class="sd-icon">✓</span>
+          <div>
+            <strong>Consulta gratuita</strong>
+            <span>Primera consulta sin cargo</span>
+          </div>
+          <span class="sd-arrow">→</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== AGENDA ===== -->
+  <section class="cta-agenda">
+    <!-- CDN: reunión de negocios / handshake -->
+    <div class="cta-bg-img"></div>
+    <div class="cta-overlay"></div>
+
+    <div class="container cta-inner">
+      <div class="cta-text">
+        <div class="section-label" data-i18n="agenda.label">Agendamiento</div>
+        <h2 data-i18n="agenda.h2">Reserve su asesoría inicial</h2>
+        <p data-i18n="agenda.body">Seleccione el día y horario que mejor se adapte a su agenda. Disponible de lunes a sábado, también en modalidad virtual.</p>
+        <div class="availability-chips">
+          <span class="chip available" data-i18n="agenda.chip1">Lun–Vie  9:00–18:00</span>
+          <span class="chip available" data-i18n="agenda.chip2">Sábados  9:00–13:00</span>
+          <span class="chip online"    data-i18n="agenda.chip3">Modalidad virtual disponible</span>
+        </div>
+      </div>
+      <div class="mini-calendar">
+        <div class="calendar-header">
+          <button class="cal-nav" id="prevMonth">‹</button>
+          <span id="calMonthYear">Mayo 2026</span>
+          <button class="cal-nav" id="nextMonth">›</button>
+        </div>
+        <div class="calendar-grid" id="calendarGrid"></div>
+        <div class="time-slots" id="timeSlots">
+          <p class="slot-hint" data-i18n="agenda.hint">Seleccione un día para ver horarios disponibles</p>
+        </div>
+        <a href="#contacto" class="btn btn-primary cal-confirm" id="calConfirm" data-i18n="agenda.confirm" style="display:none">Confirmar y completar datos →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contacto" id="contacto">
+    <div class="container contacto-grid">
+      <div class="contacto-info">
+        <div class="section-label" data-i18n="contact.label">Contacto</div>
+        <h2 data-i18n="contact.h2">Hablemos sobre <span class="accent">su caso</span></h2>
+        <p data-i18n="contact.body">Complete el formulario y le responderemos dentro de las próximas 24 horas hábiles. Toda la información es estrictamente confidencial.</p>
+        <div class="contact-items">
+          <div class="contact-item">
+            <span class="c-icon">📍</span>
+            <div><strong data-i18n="contact.loc.title">Ubicación</strong><span data-cfg="direccion">Duarte Quiros 1234, Piso 8, Córdoba</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">📞</span>
+            <div><strong data-i18n="contact.phone.title">Teléfono</strong><span data-cfg="telefono">+54 351 4000-0000</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">✉</span>
+            <div><strong data-i18n="contact.email.title">Email</strong><span data-cfg="email">consultas@estudiojuridico.com</span></div>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">⏰</span>
+            <div><strong data-i18n="contact.hours.title">Horario</strong><span data-cfg="horario">Lun–Vie 9:00–18:00 / Sáb 9:00–13:00</span></div>
+          </div>
+        </div>
+        <a href="#" class="btn-whatsapp">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span data-i18n="contact.whatsapp">Escribir por WhatsApp</span>
+        </a>
+      </div>
+
+      <div class="contacto-form-wrap">
+        <form class="contacto-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre" data-i18n="form.name.label">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" data-i18n-ph="form.name.ph" placeholder="Ej: María García" required />
+              <span class="form-error" id="error-nombre"></span>
+            </div>
+            <div class="form-group">
+              <label for="telefono" data-i18n="form.phone.label">Teléfono *</label>
+              <input type="tel" id="telefono" name="telefono" data-i18n-ph="form.phone.ph" placeholder="+54 351 0000-0000" required />
+              <span class="form-error" id="error-telefono"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="form.email.label">Correo electrónico *</label>
+            <input type="email" id="email" name="email" data-i18n-ph="form.email.ph" placeholder="correo@ejemplo.com" required />
+            <span class="form-error" id="error-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="area" data-i18n="form.area.label">Área legal de consulta *</label>
+            <select id="area" name="area" required>
+              <option value=""        data-i18n="form.area.ph">Seleccione un área...</option>
+              <option value="civil"        data-i18n="form.area.civil">Derecho Civil</option>
+              <option value="laboral"      data-i18n="form.area.laboral">Derecho Laboral</option>
+              <option value="penal"        data-i18n="form.area.penal">Derecho Penal</option>
+              <option value="comercial"    data-i18n="form.area.comercial">Derecho Comercial</option>
+              <option value="familia"      data-i18n="form.area.familia">Derecho de Familia</option>
+              <option value="inmobiliario" data-i18n="form.area.inmob">Derecho Inmobiliario</option>
+              <option value="otro"         data-i18n="form.area.otro">Otro</option>
+            </select>
+            <span class="form-error" id="error-area"></span>
+          </div>
+          <div class="form-group">
+            <label for="mensaje" data-i18n="form.msg.label">Describa brevemente su caso *</label>
+            <textarea id="mensaje" name="mensaje" rows="4" data-i18n-ph="form.msg.ph" placeholder="Cuéntenos los detalles de su situación legal. Toda la información es confidencial." required></textarea>
+            <span class="form-error" id="error-mensaje"></span>
+            <span class="char-count" id="charCount">0 / 500</span>
+          </div>
+          <div class="form-group form-check">
+            <label class="checkbox-label">
+              <input type="checkbox" id="privacidad" name="privacidad" required />
+              <span class="checkmark"></span>
+              <span data-i18n="form.privacy">Acepto la <a href="#" class="link-inline">política de privacidad</a> y que mis datos sean utilizados para gestionar esta consulta.</span>
+            </label>
+            <span class="form-error" id="error-privacidad"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span class="btn-text" data-i18n="form.submit">Enviar consulta confidencial</span>
+            <span class="btn-loader" style="display:none" data-i18n="form.sending">Enviando...</span>
+          </button>
+        </form>
+        <div class="form-success" id="formSuccess" style="display:none">
+          <div class="success-icon">✓</div>
+          <h3 data-i18n="form.ok.title">¡Consulta recibida!</h3>
+          <p>Gracias <span id="successName"></span>, <span data-i18n="form.ok.body">nos comunicaremos dentro de las próximas 24 horas hábiles.</span></p>
+          <p class="success-note" data-i18n="form.ok.note">Revise su carpeta de spam si no recibe respuesta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-icon">⚖</span>
+          <span><strong data-cfg="nombre">Estudio Jurídico</strong></span>
+        </div>
+        <p data-cfg="tagline">Estudio jurídico comprometido con la defensa de sus derechos. Atención personalizada, resultados concretos.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Instagram">ig</a>
+          <a href="#" aria-label="Facebook">fb</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col1.h">Áreas de práctica</h4>
+        <ul>
+          <li><a href="/abogados-derecho-civil-cordoba">Derecho Civil</a></li>
+          <li><a href="/abogados-derecho-laboral-cordoba">Derecho Laboral</a></li>
+          <li><a href="/abogados-derecho-penal-cordoba">Derecho Penal</a></li>
+          <li><a href="/abogados-derecho-comercial-cordoba">Derecho Comercial</a></li>
+          <li><a href="/abogados-derecho-familia-cordoba">Derecho de Familia</a></li>
+          <li><a href="/abogados-derecho-inmobiliario-cordoba">Derecho Inmobiliario</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios destacados</h4>
+        <ul>
+          <li><a href="/despido-sin-causa-abogado-cordoba">Despido sin causa</a></li>
+          <li><a href="/divorcio-express-cordoba">Divorcio express</a></li>
+          <li><a href="/desalojo-inquilino-cordoba">Desalojo de inquilinos</a></li>
+          <li><a href="/accidente-laboral-art-cordoba">Accidente laboral / ART</a></li>
+          <li><a href="/constitucion-srl-sa-sas-cordoba">Constitución de SRL / SAS</a></li>
+          <li><a href="/consulta-gratuita">Consulta gratuita</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Atendemos en</h4>
+        <ul>
+          <li><a href="/abogados-villa-carlos-paz">Villa Carlos Paz</a></li>
+          <li><a href="/abogados-alta-gracia">Alta Gracia</a></li>
+          <li><a href="/abogados-la-calera">La Calera</a></li>
+          <li><a href="/abogados-villa-allende">Villa Allende</a></li>
+          <li><a href="/abogados-jesus-maria">Jesús María</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer.col3.h">Contacto</h4>
+        <ul class="footer-contact">
+          <li>📍 <span data-cfg="direccion">Duarte Quiros 1234, Piso 8, Córdoba</span></li>
+          <li>📞 <span data-cfg="telefono">+54 351 4000-0000</span></li>
+          <li>✉ <span data-cfg="email">consultas@estudiojuridico.com</span></li>
+        </ul>
+        <a href="/consulta-gratuita" class="btn btn-primary btn-sm footer-btn" data-i18n="footer.cta">Consulta gratuita</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p data-i18n="footer.copy">© 2026 <span data-cfg="nombre">Estudio Jurídico de Abogados</span>. Todos los derechos reservados.</p>
+        <p class="footer-credit"><span data-i18n="footer.credit">Diseño y desarrollo:</span> <a href="https://developers-soft.pages.dev" class="link-inline" target="_blank" rel="noopener noreferrer">Developers-Soft</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="#" class="whatsapp-float" aria-label="WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="lang/es.js"></script>
+  <script src="lang/en.js"></script>
+  <script src="app.js"></script>
+  <script src="config.js"></script>
+</body>
+</html>

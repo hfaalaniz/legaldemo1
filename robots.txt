@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.estudiojuridico.com.ar/sitemap.xml

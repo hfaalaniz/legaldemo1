@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- ============================================================
+       SITEMAP — Estudio Jurídico Cuervos
+       Dominio     : https://www.estudiojuridico.com.ar  (placeholder)
+       Ciudad base : Córdoba, Argentina
+       Generado    : 2026-05-23
+       Total URLs  : 19 (todas reales y funcionales)
+       ============================================================ -->
+
+  <!-- ─── PÁGINA PRINCIPAL ─────────────────────────────────────── -->
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- ─── CONSULTA GRATUITA (mayor prioridad de conversión) ─────── -->
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/consulta-gratuita</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- ─── ÁREAS DE PRÁCTICA — CÓRDOBA CAPITAL ─────────────────── -->
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-derecho-laboral-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.92</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-derecho-civil-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-derecho-penal-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-derecho-familia-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-derecho-comercial-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-derecho-inmobiliario-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <!-- ─── SERVICIOS ESPECÍFICOS TOP ────────────────────────────── -->
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/despido-sin-causa-abogado-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/divorcio-express-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/desalojo-inquilino-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/constitucion-srl-sa-sas-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/accidente-laboral-art-cordoba</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.88</priority>
+  </url>
+
+  <!-- ─── GRAN CÓRDOBA — CIUDADES ──────────────────────────────── -->
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-villa-carlos-paz</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.82</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-alta-gracia</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-la-calera</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-villa-allende</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.78</priority>
+  </url>
+  <url>
+    <loc>https://www.estudiojuridico.com.ar/abogados-jesus-maria</loc>
+    <lastmod>2026-05-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.76</priority>
+  </url>
+
+</urlset>

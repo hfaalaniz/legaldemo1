@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Inteligencia Artificial / IDEs locales
+.claude/
+.vscode/
+.idea/
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+
+# Credenciales y entornos (Por seguridad, si los creás después)
+.env
+.env.*
+*.pem
