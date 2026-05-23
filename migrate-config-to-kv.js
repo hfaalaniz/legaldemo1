@@ -44,7 +44,7 @@ fs.writeFileSync(tmpFile, content);
 
 try {
   execSync(
-    `wrangler kv key put --namespace-id=REEMPLAZAR_CON_NAMESPACE_ID "config" --path="${tmpFile}"`,
+    `wrangler kv key put --namespace-id=748da31c48f249708293cc36f8179a52 "config" --path="${tmpFile}" --remote`,
     { stdio: 'inherit' }
   );
   console.log('✅ config.json subido a KV exitosamente');
