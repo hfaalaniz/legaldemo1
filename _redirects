@@ -1,0 +1,18 @@
+# Rutas limpias para landing pages (equivalente al app.get('/:slug') de server.js)
+/abogados-alta-gracia                   /landing/abogados-alta-gracia.html                   200
+/abogados-derecho-civil-cordoba         /landing/abogados-derecho-civil-cordoba.html         200
+/abogados-derecho-comercial-cordoba     /landing/abogados-derecho-comercial-cordoba.html     200
+/abogados-derecho-familia-cordoba       /landing/abogados-derecho-familia-cordoba.html       200
+/abogados-derecho-inmobiliario-cordoba  /landing/abogados-derecho-inmobiliario-cordoba.html  200
+/abogados-derecho-laboral-cordoba       /landing/abogados-derecho-laboral-cordoba.html       200
+/abogados-derecho-penal-cordoba         /landing/abogados-derecho-penal-cordoba.html         200
+/abogados-jesus-maria                   /landing/abogados-jesus-maria.html                   200
+/abogados-la-calera                     /landing/abogados-la-calera.html                     200
+/abogados-villa-allende                 /landing/abogados-villa-allende.html                 200
+/abogados-villa-carlos-paz              /landing/abogados-villa-carlos-paz.html              200
+/accidente-laboral-art-cordoba          /landing/accidente-laboral-art-cordoba.html          200
+/constitucion-srl-sa-sas-cordoba        /landing/constitucion-srl-sa-sas-cordoba.html        200
+/consulta-gratuita                      /landing/consulta-gratuita.html                      200
+/desalojo-inquilino-cordoba             /landing/desalojo-inquilino-cordoba.html             200
+/despido-sin-causa-abogado-cordoba      /landing/despido-sin-causa-abogado-cordoba.html      200
+/divorcio-express-cordoba               /landing/divorcio-express-cordoba.html               200

@@ -1,16 +1,21 @@
-# Dependencias
+# Dependencias Node (no se suben a Cloudflare Pages)
 node_modules/
 
-# Inteligencia Artificial / IDEs locales
-.claude/
-.vscode/
-.idea/
+# Archivos de entorno y secretos
+.env
+.env.*
 
-# Sistema Operativo
+# Carpeta de Claude Code
+.claude/
+
+# Config con datos sensibles (se guarda en KV de Cloudflare)
+# Comentar esta línea si config.json solo tiene datos públicos
+# config.json
+
+# Archivos de sistema
 .DS_Store
 Thumbs.db
 
-# Credenciales y entornos (Por seguridad, si los creás después)
-.env
-.env.*
-*.pem
+# Logs
+*.log
+npm-debug.log*
